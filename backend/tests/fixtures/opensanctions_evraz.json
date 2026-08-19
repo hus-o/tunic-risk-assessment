@@ -1,0 +1,409 @@
+{
+  "responses": {
+    "evraz": {
+      "query": {
+        "id": null,
+        "properties": {
+          "jurisdiction": [
+            "gb"
+          ],
+          "name": [
+            "EVRAZ PLC"
+          ],
+          "registrationNumber": [
+            "07784342"
+          ]
+        },
+        "schema": "Company"
+      },
+      "results": [
+        {
+          "caption": "Evraz Plc",
+          "datasets": [
+            "eu_esma_saris",
+            "ua_war_sanctions",
+            "eu_journal_sanctions",
+            "ch_seco_sanctions",
+            "be_fod_sanctions",
+            "ext_gb_fca_firds",
+            "gb_fcdo_sanctions",
+            "gem_energy_ownership",
+            "ext_gleif",
+            "fr_tresor_gels_avoir",
+            "eu_fsf",
+            "permid",
+            "gb_coh_disqualified",
+            "ua_nsdc_sanctions",
+            "no_nbim_exclusions",
+            "opencorporates",
+            "mc_fund_freezes",
+            "ext_eu_esma_firds",
+            "ext_gb_coh_psc",
+            "nz_russia_sanctions"
+          ],
+          "explanations": {
+            "bic_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "dob_day_disjoint": {
+              "candidate": null,
+              "detail": "No birth dates provided",
+              "query": null,
+              "score": 0.0
+            },
+            "dob_year_disjoint": {
+              "candidate": null,
+              "detail": "No birth years provided",
+              "query": null,
+              "score": 0.0
+            },
+            "identifier_match": {
+              "candidate": null,
+              "detail": "Matched identifiers: 07784342",
+              "query": null,
+              "score": 1.0
+            },
+            "inn_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "lei_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "name_match": {
+              "candidate": "Evraz Plc",
+              "detail": "['evraz plc' literalMatch: 1.00, weight 1.00]",
+              "query": "EVRAZ PLC",
+              "score": 1.0
+            },
+            "npi_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "ogrn_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "uei_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "vessel_imo_mmsi_match": {
+              "candidate": null,
+              "detail": "Not a vessel",
+              "query": null,
+              "score": 0.0
+            }
+          },
+          "first_seen": "2023-04-20T10:50:14",
+          "id": "NK-oGKmPxmTtKm8LBMvN4iuKi",
+          "last_change": "2026-06-09T20:29:36",
+          "last_seen": "2026-06-26T12:40:01",
+          "match": true,
+          "properties": {
+            "address": [
+              "Portman House 2, Portman Street, LONDON, W1H 6DU, United Kingdom",
+              "PORTMAN HOUSE 2 PORTMAN STREET, W1H 6DU LONDON",
+              "2 Portman Street, London W1H 6DU, UNITED KINGDOM",
+              "London, City of, United Kingdom",
+              "2 Portman Street London, United Kingdom, W1H 6DU",
+              "2 PORTMAN STREET, LONDON W1H 6DU, WSM",
+              "2 Portman Street, LONDON, W1H 6DU, United Kingdom",
+              "\u0421\u043f\u043e\u043b\u0443\u0447\u0435\u043d\u0435 \u041a\u043e\u0440\u043e\u043b\u0456\u0432\u0441\u0442\u0432\u043e \u0412\u0435\u043b\u0438\u043a\u043e\u0431\u0440\u0438\u0442\u0430\u043d\u0456\u0457 \u0456 \u041f\u0456\u0432\u043d\u0456\u0447\u043d\u043e\u0457 \u0406\u0440\u043b\u0430\u043d\u0434\u0456\u0457, \u043c. \u041b\u043e\u043d\u0434\u043e\u043d (2 Portman Street, London, England, W1H 6DU).",
+              "2 Portman Street, W1H 6DU Londres, Royaume-Uni",
+              "5th Floor, 6 St. Andrew Street, London EC4A 3AE, United Kingdom",
+              "2 Portman Street, London W1H 6DU, United Kingdom",
+              "2, PORTMAN STREET, LONDON W1H 6DU, WSM"
+            ],
+            "addressEntity": [
+              "addr-9400a2b84fc50f8d9d465e3d96af00dcad5bbeac"
+            ],
+            "alias": [
+              "\u0415\u0432\u0440\u0430\u0437",
+              "Evraz Nyrt.",
+              "Yevraz PLS"
+            ],
+            "country": [
+              "gb"
+            ],
+            "createdAt": [
+              "2025-12-12"
+            ],
+            "description": [
+              "legal entity"
+            ],
+            "email": [
+              "info@evraz.com"
+            ],
+            "incorporationDate": [
+              "1992",
+              "2011-09-23"
+            ],
+            "jurisdiction": [
+              "gb"
+            ],
+            "legalForm": [
+              "The Companies Act 2006",
+              "PLC",
+              "Cwmni Cyfyngedig Cyhoeddus",
+              "Public Limited Company",
+              "soci\u00e9t\u00e9 anonyme"
+            ],
+            "leiCode": [
+              "5493005B7DAN39RXLK23"
+            ],
+            "mainCountry": [
+              "gb"
+            ],
+            "modifiedAt": [
+              "2025-12-12"
+            ],
+            "name": [
+              "EVRAZ",
+              "Evraz PLC",
+              "\u0404\u0432\u0440\u0430\u0437 \u041f\u041b\u0421",
+              "Evraz Nyrt.",
+              "Evraz Plc"
+            ],
+            "notes": [
+              "Type of entity: Public Limited Company",
+              "GB202537249 (euvat-European Union standardized VAT number) (VAT number: GB202537249 Date of registration: 1992)",
+              "Evraz PLC est une soci\u00e9t\u00e9 britannique de premier plan dans les industries mini\u00e8re et sid\u00e9rurgique, dont les activit\u00e9s principales se d\u00e9roulent en F\u00e9d\u00e9ration de Russie. Par cons\u00e9quent, Evraz PLC exerce des activit\u00e9s dans un secteur \u00e9conomique qui fournit une source substantielle de revenus au gouvernement de la F\u00e9d\u00e9ration de Russie, qui est responsable de l'annexion de la Crim\u00e9e et de la d\u00e9stabilisation de l'Ukraine.",
+              "Adresse: 2 Portman Street, W1H 6DU Londres, Royaume-Uni\nType d'entit\u00e9: Soci\u00e9t\u00e9 anonyme\nDate d'enregistrement: 1992\nNum\u00e9ro de TVA: GB202537249",
+              "VAT number: GB202537249",
+              "(Date of UN designation: 2025-10-23)",
+              "Evraz PLC is a UK-based company that is leading in the steel and mining industries, with its core business taking place in the Russian Federation. Therefore, Evraz PLC is involved in an economic sector providing a substantial source of revenue to the Government of the Russian Federation, which is responsible for the annexation of Crimea and the destabilisation of Ukraine.",
+              "Evraz PLC is a UK-based company that is leading in the steel and mining industries, with its core business taking place in the Russian Federation.",
+              "The Director Disqualification Sanction was imposed on 09/04/2025.",
+              "Disqualified"
+            ],
+            "opencorporatesUrl": [
+              "https://opencorporates.com/companies/gb/07784342"
+            ],
+            "permId": [
+              "5036227579"
+            ],
+            "phone": [
+              "+74953631963"
+            ],
+            "previousName": [
+              "PROJECT SAVANNAH PLC"
+            ],
+            "programId": [
+              "UA-SA1644",
+              "GB-RUS",
+              "SECO-UKRAINE",
+              "EU-UKR",
+              "NZ-RSA2022"
+            ],
+            "registrationNumber": [
+              "'07784342",
+              "07784342"
+            ],
+            "ricCode": [
+              "EVRE.L"
+            ],
+            "sector": [
+              "Manufacture of basic iron and steel and of ferro-alloys"
+            ],
+            "sourceUrl": [
+              "https://war-sanctions.gur.gov.ua/en/sanctions/companies/3712",
+              "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32025R2035",
+              "https://find-and-update.company-information.service.gov.uk/disqualified-officers/corporate/PtzUbzphPmvQZ1b-h0HA8fIHUeU",
+              "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=OJ:L_202502035",
+              "https://permid.org/1-5036227579",
+              "https://find-and-update.company-information.service.gov.uk/company/07784342",
+              "https://gels-avoirs.dgtresor.gouv.fr/Gels/RegistreDetail?idRegistre=8620"
+            ],
+            "status": [
+              "Active"
+            ],
+            "summary": [
+              "Public Limited Company (PLC)"
+            ],
+            "taxNumber": [
+              "GB202537249"
+            ],
+            "ticker": [
+              "EVR"
+            ],
+            "topics": [
+              "corp.public",
+              "corp.disqual",
+              "debarment",
+              "sanction"
+            ],
+            "vatCode": [
+              "GB202537249"
+            ],
+            "website": [
+              "http://www.evraz.com/en",
+              "https://www.evraz.com/en/"
+            ]
+          },
+          "referents": [
+            "gb-hmt-15380",
+            "nz-ru-ent-227-evraz-plc",
+            "mc-freezes-6f1cb9373b3d8727854f647febefc51da8850104",
+            "be-fod-90885f7d5274f99c45bc9c27070370dbc9e97ccf",
+            "ua-ws-entity-3712",
+            "eu-fsf-eu-13803-67",
+            "lei-5493005B7DAN39RXLK23",
+            "gb-coh-ptzubzphpmvqz1b-h0ha8fihueu",
+            "gb-coh-psc-08311287-wxqh9bcbcaen43c-jrur-jtwa0a",
+            "ch-seco-99043",
+            "ua-nsdc-18843-evraz-pls",
+            "gem-own-e100001000663",
+            "gb-fcdo-rus1027",
+            "no-nbim-evraz-plc",
+            "fr-ga-8620",
+            "oc-companies-gb-07784342",
+            "eu-oj-df8b119971abfa4c6dcecd1a90ff8e39bc8e65db"
+          ],
+          "schema": "Company",
+          "score": 1.0,
+          "target": true
+        },
+        {
+          "caption": "EVRAZ NORTH AMERICA PLC",
+          "datasets": [
+            "ann_graph_topics",
+            "ext_gb_coh_psc"
+          ],
+          "explanations": {
+            "bic_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "dob_day_disjoint": {
+              "candidate": null,
+              "detail": "No birth dates provided",
+              "query": null,
+              "score": 0.0
+            },
+            "dob_year_disjoint": {
+              "candidate": null,
+              "detail": "No birth years provided",
+              "query": null,
+              "score": 0.0
+            },
+            "inn_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "lei_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "name_match": {
+              "candidate": "EVRAZ NORTH AMERICA PLC",
+              "detail": "['plc'\u2248'plc' symbolMatch [ORGCLS:JSC]: 1.00, weight 0.70] ['evraz' literalMatch: 1.00, weight 1.00] ['north' extraResultPart: 0.00, weight 0.20] ['america' extraResultPart: 0.00, weight 0.16]",
+              "query": "EVRAZ PLC",
+              "score": 0.8252427184466019
+            },
+            "npi_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "ogrn_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "uei_code_match": {
+              "candidate": null,
+              "detail": "No identifier match",
+              "query": null,
+              "score": 0.0
+            },
+            "vessel_imo_mmsi_match": {
+              "candidate": null,
+              "detail": "Not a vessel",
+              "query": null,
+              "score": 0.0
+            }
+          },
+          "first_seen": "2024-05-22T12:40:01",
+          "id": "oc-companies-gb-08311287",
+          "last_change": "2026-07-17T11:41:51",
+          "last_seen": "2026-07-17T13:42:02",
+          "match": true,
+          "properties": {
+            "address": [
+              "2 PORTMAN STREET, W1H 6DU LONDON"
+            ],
+            "country": [
+              "gb"
+            ],
+            "incorporationDate": [
+              "2012-11-28"
+            ],
+            "jurisdiction": [
+              "gb"
+            ],
+            "legalForm": [
+              "Public Limited Company"
+            ],
+            "name": [
+              "EVRAZ NORTH AMERICA PLC"
+            ],
+            "opencorporatesUrl": [
+              "https://opencorporates.com/companies/gb/08311287"
+            ],
+            "previousName": [
+              "VISCARIA LIMITED"
+            ],
+            "registrationNumber": [
+              "08311287"
+            ],
+            "sector": [
+              "Activities of other holding companies n.e.c."
+            ],
+            "sourceUrl": [
+              "https://find-and-update.company-information.service.gov.uk/company/08311287"
+            ],
+            "status": [
+              "Active"
+            ],
+            "topics": [
+              "sanction.control",
+              "sanction.linked"
+            ]
+          },
+          "referents": [],
+          "schema": "Company",
+          "score": 0.8252427184466019,
+          "target": true
+        }
+      ],
+      "status": 200,
+      "total": {
+        "relation": "eq",
+        "value": 2
+      }
+    }
+  }
+}

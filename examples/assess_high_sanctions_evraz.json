@@ -1,0 +1,206 @@
+{
+  "request_id": "938567f2-b363-4944-a7ed-8fafdeb54244",
+  "generated_at": "2026-08-19T22:39:29.579969Z",
+  "input_echo": {
+    "company_name": "Evraz PLC",
+    "registration_number": "07784342",
+    "jurisdiction": "GB"
+  },
+  "name_mismatch_warning": null,
+  "profile": {
+    "company_name": "EVRAZ PLC",
+    "registration_number": "07784342",
+    "jurisdiction": "GB",
+    "company_status": "active",
+    "company_type": "plc",
+    "registered_address": "Portman House 2, Portman Street, London, United Kingdom, W1H 6DU",
+    "has_insolvency_history": false,
+    "undeliverable_registered_office_address": false,
+    "registered_office_is_in_dispute": false,
+    "filings": {
+      "incorporation_date": "2011-09-23",
+      "age_months": 181,
+      "accounts_overdue": true,
+      "confirmation_overdue": false,
+      "too_new_to_have_filed": false
+    },
+    "officers": [
+      {
+        "name": "BASKATOV, Maxim, Mr.",
+        "officer_role": "director",
+        "appointed_on": "2025-03-20",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      },
+      {
+        "name": "NIKISHIN, Roman, Mr.",
+        "officer_role": "director",
+        "appointed_on": "2025-03-21",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      }
+    ],
+    "officers_truncated": false
+  },
+  "sanctions": {
+    "match_found": true,
+    "threshold": 0.7,
+    "matches": [
+      {
+        "entity_id": "NK-oGKmPxmTtKm8LBMvN4iuKi",
+        "caption": "Evraz Plc",
+        "score": 1,
+        "topics": [
+          "debarment",
+          "sanction",
+          "corp.disqual"
+        ],
+        "datasets": [
+          "fr_tresor_gels_avoir",
+          "gb_coh_disqualified",
+          "eu_esma_saris",
+          "ext_gb_fca_firds",
+          "ext_eu_esma_firds",
+          "ua_war_sanctions",
+          "permid",
+          "gem_energy_ownership",
+          "nz_russia_sanctions",
+          "ext_gleif",
+          "ua_nsdc_sanctions",
+          "ext_gb_coh_psc",
+          "ch_seco_sanctions",
+          "gb_fcdo_sanctions",
+          "no_nbim_exclusions",
+          "opencorporates",
+          "eu_journal_sanctions",
+          "be_fod_sanctions",
+          "eu_fsf",
+          "mc_fund_freezes"
+        ]
+      },
+      {
+        "entity_id": "oc-companies-gb-08311287",
+        "caption": "EVRAZ NORTH AMERICA PLC",
+        "score": 0.8252427184466019,
+        "topics": [
+          "sanction.linked",
+          "sanction.control"
+        ],
+        "datasets": [
+          "ext_gb_coh_psc",
+          "ann_graph_topics"
+        ]
+      }
+    ]
+  },
+  "adverse_media": {
+    "coverage": "found",
+    "findings": [
+      {
+        "summary": "Evraz PLC's listing on the London Stock Exchange has been suspended due to sanctions related to the 2022 Russian invasion of Ukraine.",
+        "topics": [
+          "sanctions",
+          "stock suspension",
+          "geopolitics"
+        ],
+        "source_url": "https://en.wikipedia.org/wiki/Evraz",
+        "source_title": "Evraz - Wikipedia",
+        "evidence_quote": "Its listing on the London Stock Exchange (LSE) has been suspended since March 2022 because of sanctions over the 2022 Russian invasion of Ukraine.",
+        "matched_on": "distinctive_name_tokens",
+        "entity_confirmed": true,
+        "found_via": "neutral_query"
+      },
+      {
+        "summary": "Evraz PLC operates in an economic sector providing substantial revenue to the Russian government, which is linked to the annexation of Crimea and destabilisation of Ukraine.",
+        "topics": [
+          "sanctions",
+          "revenue source",
+          "geopolitics"
+        ],
+        "source_url": "https://www.opensanctions.org/entities/no-nbim-evraz-plc",
+        "source_title": "Evraz Plc – OpenSanctions",
+        "evidence_quote": "Therefore, Evraz PLC is involved in an economic sector providing a substantial source of revenue to the Government of the Russian Federation, which is responsible for the annexation of Crimea and the destabilisation of Ukraine.",
+        "matched_on": "distinctive_name_tokens",
+        "entity_confirmed": true,
+        "found_via": "neutral_query"
+      },
+      {
+        "summary": "Evraz plc was included in EU and US sanctions against Russian factories and companies.",
+        "topics": [
+          "sanctions",
+          "regulatory penalty"
+        ],
+        "source_url": "https://gmk.center/en/news/new-eu-sanctions-package-against-russia-includes-steel-company-evraz",
+        "source_title": "New EU sanctions package against Russia includes steel company Evraz",
+        "evidence_quote": "Evraz pls is included in the list of Russian factories that have already been hit by EU and US sanctions.",
+        "matched_on": "distinctive_name_tokens",
+        "entity_confirmed": true,
+        "found_via": "neutral_query"
+      }
+    ],
+    "unconfirmed_mentions": [],
+    "queries_used": [],
+    "raw_snippets_preserved": null
+  },
+  "sources": [
+    {
+      "source": "companies_house",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T14:52:00.590166Z",
+      "from_cache": true,
+      "latency_ms": 41
+    },
+    {
+      "source": "news",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:39:26.856095Z",
+      "from_cache": false,
+      "latency_ms": 5960
+    },
+    {
+      "source": "opensanctions",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:39:21.183825Z",
+      "from_cache": false,
+      "latency_ms": 292
+    }
+  ],
+  "risk_tier": "high",
+  "risk_points": 6,
+  "risk_breakdown": [
+    {
+      "signal": "accounts_overdue",
+      "points": 2,
+      "evidence": "accounts overdue"
+    },
+    {
+      "signal": "sanctions_match",
+      "points": 3,
+      "evidence": "Evraz Plc (score 1.00, topics: debarment, sanction, corp.disqual)"
+    },
+    {
+      "signal": "adverse_media",
+      "points": 1,
+      "evidence": "Evraz PLC's listing on the London Stock Exchange has been suspended due to sanctions related to the 2022 Russian invasion of Ukraine. (matched via distinctive_name_tokens)"
+    }
+  ],
+  "blocking_notice": null,
+  "completeness_score": 0.917,
+  "narrative": "EVRAZ PLC presents a high risk for engagement, primarily driven by critical regulatory and financial red flags. The company has a direct, high-confidence match on international sanctions lists and multiple confirmed adverse media reports detailing its suspension from the London Stock Exchange and restrictions tied to geopolitical conflicts. Additionally, the presence of overdue accounts compounds these severe compliance issues, indicating potential operational and financial instability. Together, these signals highlight substantial legal, financial, and reputational exposure for any prospective partner.",
+  "model_ids": {
+    "extraction": "gemini-3.5-flash-lite",
+    "synthesis": "gemini-3.5-flash-lite"
+  },
+  "prompt_versions": {
+    "extraction": "extraction_v1",
+    "synthesis": "synthesis_v1"
+  }
+}

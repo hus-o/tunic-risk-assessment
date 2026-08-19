@@ -1,0 +1,66 @@
+{
+  "accounts": {
+    "accounting_reference_date": {
+      "day": "31",
+      "month": "12"
+    },
+    "last_accounts": {
+      "made_up_to": "2021-12-31",
+      "period_end_on": "2021-12-31",
+      "period_start_on": "2021-01-01",
+      "type": "group"
+    },
+    "next_accounts": {
+      "due_on": "2023-06-30",
+      "overdue": true,
+      "period_end_on": "2022-12-31",
+      "period_start_on": "2022-01-01"
+    },
+    "next_due": "2023-06-30",
+    "next_made_up_to": "2022-12-31",
+    "overdue": true
+  },
+  "can_file": true,
+  "company_name": "EVRAZ PLC",
+  "company_number": "07784342",
+  "company_status": "active",
+  "confirmation_statement": {
+    "last_made_up_to": "2025-09-26",
+    "next_due": "2026-10-10",
+    "next_made_up_to": "2026-09-26",
+    "overdue": false
+  },
+  "date_of_creation": "2011-09-23",
+  "etag": "4f351d4a54956bfd80dd0469a4e53001aa46e168",
+  "has_been_liquidated": false,
+  "has_charges": false,
+  "has_insolvency_history": false,
+  "has_super_secure_pscs": false,
+  "jurisdiction": "england-wales",
+  "links": {
+    "exemptions": "/company/07784342/exemptions",
+    "filing_history": "/company/07784342/filing-history",
+    "officers": "/company/07784342/officers",
+    "self": "/company/07784342"
+  },
+  "previous_company_names": [
+    {
+      "ceased_on": "2011-10-13",
+      "effective_from": "2011-09-23",
+      "name": "PROJECT SAVANNAH PLC"
+    }
+  ],
+  "registered_office_address": {
+    "address_line_1": "Portman House 2",
+    "address_line_2": "Portman Street",
+    "locality": "London",
+    "postal_code": "W1H 6DU",
+    "region": "United Kingdom"
+  },
+  "registered_office_is_in_dispute": false,
+  "sic_codes": [
+    "24100"
+  ],
+  "type": "plc",
+  "undeliverable_registered_office_address": false
+}

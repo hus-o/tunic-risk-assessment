@@ -1,0 +1,27 @@
+{
+  "responses": {
+    "timpson": {
+      "query": {
+        "id": null,
+        "properties": {
+          "jurisdiction": [
+            "gb"
+          ],
+          "name": [
+            "TIMPSON LIMITED"
+          ],
+          "registrationNumber": [
+            "00675216"
+          ]
+        },
+        "schema": "Company"
+      },
+      "results": [],
+      "status": 200,
+      "total": {
+        "relation": "eq",
+        "value": 0
+      }
+    }
+  }
+}

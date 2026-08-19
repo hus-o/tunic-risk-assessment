@@ -1,0 +1,53 @@
+{
+  "active_count": 69,
+  "date_of_birth": {
+    "month": 1,
+    "year": 1967
+  },
+  "etag": "c510e65a9d3489218f90e543d40be26a22edd824",
+  "inactive_count": 46,
+  "is_corporate_officer": false,
+  "items": [
+    {
+      "address": {
+        "address_line_1": "Claverton Road",
+        "country": "United Kingdom",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT",
+        "premises": "Timpson House"
+      },
+      "appointed_on": "2026-03-13",
+      "appointed_to": {
+        "company_name": "COLLECTIVE PENSIONS LIMITED",
+        "company_number": "16535793",
+        "company_status": "active"
+      },
+      "country_of_residence": "United Kingdom",
+      "identity_verification_details": {
+        "appointment_verification_end_on": "9999-12-31",
+        "appointment_verification_start_on": "2026-03-18"
+      },
+      "is_pre_1992_appointment": false,
+      "links": {
+        "company": "/company/16535793"
+      },
+      "name": "Paresh MAJITHIA",
+      "name_elements": {
+        "forename": "Paresh",
+        "surname": "MAJITHIA",
+        "title": "Mr"
+      },
+      "nationality": "British",
+      "officer_role": "director"
+    }
+  ],
+  "items_per_page": 1,
+  "kind": "personal-appointment",
+  "links": {
+    "self": "/officers/zZpDWRMBwUWYKL35QojzzrXUW74/appointments"
+  },
+  "name": "Paresh MAJITHIA",
+  "resigned_count": 16,
+  "start_index": 0,
+  "total_results": 131
+}

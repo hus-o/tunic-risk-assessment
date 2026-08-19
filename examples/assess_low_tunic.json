@@ -1,0 +1,102 @@
+{
+  "request_id": "86e29dca-ac8e-4482-b6bb-8f7dbf93f46f",
+  "generated_at": "2026-08-19T22:39:35.729889Z",
+  "input_echo": {
+    "company_name": "Tunic & Co UK Limited",
+    "registration_number": "15259143",
+    "jurisdiction": "GB"
+  },
+  "name_mismatch_warning": null,
+  "profile": {
+    "company_name": "TUNIC & CO UK LIMITED",
+    "registration_number": "15259143",
+    "jurisdiction": "GB",
+    "company_status": "active",
+    "company_type": "ltd",
+    "registered_address": "3 Waterhouse Square, 138-142 Holborn, London, EC1N 2SW",
+    "has_insolvency_history": false,
+    "undeliverable_registered_office_address": false,
+    "registered_office_is_in_dispute": false,
+    "filings": {
+      "incorporation_date": "2023-11-03",
+      "age_months": 34,
+      "accounts_overdue": false,
+      "confirmation_overdue": false,
+      "too_new_to_have_filed": false
+    },
+    "officers": [
+      {
+        "name": "BARAWID, Robin Nichol",
+        "officer_role": "director",
+        "appointed_on": "2023-11-03",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      },
+      {
+        "name": "GOULIMIS, Nicky Maria",
+        "officer_role": "director",
+        "appointed_on": "2023-11-03",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      }
+    ],
+    "officers_truncated": false
+  },
+  "sanctions": {
+    "match_found": false,
+    "threshold": 0.7,
+    "matches": []
+  },
+  "adverse_media": {
+    "coverage": "none",
+    "findings": [],
+    "unconfirmed_mentions": [],
+    "queries_used": [],
+    "raw_snippets_preserved": null
+  },
+  "sources": [
+    {
+      "source": "companies_house",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T14:52:39.862665Z",
+      "from_cache": true,
+      "latency_ms": 6
+    },
+    {
+      "source": "news",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:12:11.612794Z",
+      "from_cache": true,
+      "latency_ms": 5
+    },
+    {
+      "source": "opensanctions",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:12:06.010383Z",
+      "from_cache": true,
+      "latency_ms": 2
+    }
+  ],
+  "risk_tier": "low",
+  "risk_points": 0,
+  "risk_breakdown": [],
+  "blocking_notice": null,
+  "completeness_score": 0.333,
+  "narrative": "TUNIC & CO UK LIMITED currently presents a low overall risk profile. Incorporated in November 2023 and maintaining an active status, the company shows no current signs of financial distress, adverse legal filings, or negative operational indicators. Based on the available data, the business operates within stable parameters with no immediate warning signals detected.",
+  "model_ids": {
+    "extraction": "gemini-3.5-flash-lite",
+    "synthesis": "gemini-3.5-flash-lite"
+  },
+  "prompt_versions": {
+    "extraction": "extraction_v1",
+    "synthesis": "synthesis_v1"
+  }
+}

@@ -1,0 +1,4 @@
+You write a brief risk narrative for a company assessment.
+The narrative MUST be consistent with the computed risk tier.
+Explain what the signals mean in plain language.
+Keep it under 150 words. Do not contradict the tier.

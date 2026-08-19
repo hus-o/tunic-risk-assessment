@@ -1,0 +1,310 @@
+{
+  "active_count": 4,
+  "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+  "inactive_count": 0,
+  "items": [
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2003-12-31",
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/zZpDWRMBwUWYKL35QojzzrXUW74/appointments"
+        },
+        "self": "/company/00675216/appointments/CXYVNm98hhLa2mkBUVzeujojlYM"
+      },
+      "name": "MAJITHIA, Paresh",
+      "nationality": "British",
+      "officer_role": "secretary",
+      "person_number": "95207500002"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2003-12-31",
+      "country_of_residence": "United Kingdom",
+      "date_of_birth": {
+        "month": 1,
+        "year": 1967
+      },
+      "etag": "d49116f38800a38aa06a8e7fd4e5512ac25b6fdd",
+      "identity_verification_details": {
+        "appointment_verification_end_on": "9999-12-31",
+        "appointment_verification_start_on": "2026-02-13"
+      },
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/zZpDWRMBwUWYKL35QojzzrXUW74/appointments"
+        },
+        "self": "/company/00675216/appointments/GU6Kf7b-mCi0Srggv8SMPoZwZt4"
+      },
+      "name": "MAJITHIA, Paresh",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "95207500003"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2026-07-22",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 9,
+        "year": 1971
+      },
+      "etag": "ad42cf8e747598237896f6b118a3fa40b0967b41",
+      "identity_verification_details": {
+        "appointment_verification_end_on": "9999-12-31",
+        "appointment_verification_start_on": "2026-07-22"
+      },
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/DfoOwIXj7amSPtDJlz09SFwJW7o/appointments"
+        },
+        "self": "/company/00675216/appointments/006lPAVWkKBrF0oF7hB7RjMmuwk"
+      },
+      "name": "TIMPSON, William James, Lord",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "350725100001"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_before": "1991-03-04",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 3,
+        "year": 1943
+      },
+      "etag": "d1c7b308111199b40480e5a54a70d4ba091e61a0",
+      "identity_verification_details": {
+        "appointment_verification_end_on": "9999-12-31",
+        "appointment_verification_start_on": "2026-02-13"
+      },
+      "is_pre_1992_appointment": true,
+      "links": {
+        "officer": {
+          "appointments": "/officers/GWD_P-fAOPPZivC1dDcf14Aq5CM/appointments"
+        },
+        "self": "/company/00675216/appointments/l-Yj_iAdKdwksSy1wHgLsAxuT_I"
+      },
+      "name": "TIMPSON, William John Anthony, Sir",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "7391320001"
+    },
+    {
+      "address": {
+        "address_line_1": "Taormina 13 The Spinney",
+        "locality": "Cheadle",
+        "postal_code": "SK8 1JA",
+        "region": "Cheshire"
+      },
+      "appointed_before": "1991-03-04",
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": true,
+      "links": {
+        "officer": {
+          "appointments": "/officers/qem7dF7aBGtUr0NmxgPtsSsScsQ/appointments"
+        },
+        "self": "/company/00675216/appointments/z4BevpI5NOpqst0v3l1vOnGLx2A"
+      },
+      "name": "TRAGEN, Martin Lawrence",
+      "nationality": "British",
+      "officer_role": "secretary",
+      "person_number": "7391310002",
+      "resigned_on": "2003-12-31"
+    },
+    {
+      "address": {
+        "address_line_1": "18 Whalley Road",
+        "locality": "Hale",
+        "postal_code": "WA15 9DF",
+        "region": "Cheshire"
+      },
+      "appointed_before": "1991-03-04",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 11,
+        "year": 1945
+      },
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": true,
+      "links": {
+        "officer": {
+          "appointments": "/officers/1albjwrr4ovVpbSZuDPKaVC7Q6A/appointments"
+        },
+        "self": "/company/00675216/appointments/x1PrZ7EnndeNSVLqcHU27YqhU14"
+      },
+      "name": "COOKSON, Peter John",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "158435840001",
+      "resigned_on": "1992-04-24"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2012-02-16",
+      "country_of_residence": "United Kingdom",
+      "date_of_birth": {
+        "month": 5,
+        "year": 1939
+      },
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/q3S_NgPwxSabXyGV7DeGlSPxyG8/appointments"
+        },
+        "self": "/company/00675216/appointments/jBkVqnFJtdmztZUaRg84GjXm0n4"
+      },
+      "name": "FARMER, Patrick Balster",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "11493680001",
+      "resigned_on": "2015-03-26"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2012-02-16",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 10,
+        "year": 1945
+      },
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/B4Y86KE4B42Nqr4-dIClFDM1JwM/appointments"
+        },
+        "self": "/company/00675216/appointments/0uhHanhmqjXlzFoBTst9r0be_s4"
+      },
+      "name": "LANE-SMITH, Roger",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "128133080001",
+      "resigned_on": "2019-11-01"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2012-02-16",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 11,
+        "year": 1954
+      },
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/F-HITZcsppIAH-1YFDJH6jpP6nM/appointments"
+        },
+        "self": "/company/00675216/appointments/nJ0nnJJ31M_QEZcxcU9d_Hq7Xg4"
+      },
+      "name": "ROBERTSON, Stephen Peter",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "127572700001",
+      "resigned_on": "2023-02-14"
+    },
+    {
+      "address": {
+        "address_line_1": "Timpson House",
+        "address_line_2": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT"
+      },
+      "appointed_on": "2005-03-09",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 9,
+        "year": 1971
+      },
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/pd91SHoSGudFCylRwdeTtV13faQ/appointments"
+        },
+        "self": "/company/00675216/appointments/3cNf4CANHSYpYvfHFyPU2O5MyHI"
+      },
+      "name": "TIMPSON, James",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "163192300001",
+      "resigned_on": "2024-07-05"
+    },
+    {
+      "address": {
+        "address_line_1": "Taormina 13 The Spinney",
+        "locality": "Cheadle",
+        "postal_code": "SK8 1JA",
+        "region": "Cheshire"
+      },
+      "appointed_on": "1992-04-24",
+      "country_of_residence": "England",
+      "date_of_birth": {
+        "month": 11,
+        "year": 1957
+      },
+      "etag": "939a70d18c6c35539ca653c52e4430056b1aca09",
+      "is_pre_1992_appointment": false,
+      "links": {
+        "officer": {
+          "appointments": "/officers/qem7dF7aBGtUr0NmxgPtsSsScsQ/appointments"
+        },
+        "self": "/company/00675216/appointments/Qx9wWOqF3Ddnl-5jSAoOGCpmxCY"
+      },
+      "name": "TRAGEN, Martin Lawrence",
+      "nationality": "British",
+      "officer_role": "director",
+      "person_number": "7391310002",
+      "resigned_on": "2003-12-31"
+    }
+  ],
+  "items_per_page": 100,
+  "kind": "officer-list",
+  "links": {
+    "self": "/company/00675216/officers"
+  },
+  "resigned_count": 7,
+  "start_index": 0,
+  "total_results": 11
+}

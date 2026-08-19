@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Env / secrets
+.env
+.env.local
+*.local
+
+# Data
+*.db
+*.sqlite
+*.sqlite3
+backend/data/
+
+# OS / editor / take-home briefs & plans
+.DS_Store
+.idea/
+.vscode/
+.impeccable/
+*.pdf
+PLAN.md
+I want to explore this take home task for a job in.md
+probe_output/
+

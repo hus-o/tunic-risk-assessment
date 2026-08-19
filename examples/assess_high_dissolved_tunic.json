@@ -1,0 +1,100 @@
+{
+  "request_id": "69d6d60c-dcf5-4a8b-83a6-49b1899f0dac",
+  "generated_at": "2026-08-19T22:39:35.695279Z",
+  "input_echo": {
+    "company_name": "Tunic LTD",
+    "registration_number": "14171589",
+    "jurisdiction": "GB"
+  },
+  "name_mismatch_warning": null,
+  "profile": {
+    "company_name": "TUNIC LTD",
+    "registration_number": "14171589",
+    "jurisdiction": "GB",
+    "company_status": "dissolved",
+    "company_type": "ltd",
+    "registered_address": "14171589: COMPANIES HOUSE DEFAULT ADDRESS, Cardiff, CF14 8LH",
+    "has_insolvency_history": false,
+    "undeliverable_registered_office_address": false,
+    "registered_office_is_in_dispute": true,
+    "filings": {
+      "incorporation_date": "2022-06-14",
+      "age_months": 50,
+      "accounts_overdue": false,
+      "confirmation_overdue": false,
+      "too_new_to_have_filed": false
+    },
+    "officers": [
+      {
+        "name": "KHAN, Nasir",
+        "officer_role": "director",
+        "appointed_on": "2022-06-14",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      }
+    ],
+    "officers_truncated": false
+  },
+  "sanctions": {
+    "match_found": false,
+    "threshold": 0.7,
+    "matches": []
+  },
+  "adverse_media": {
+    "coverage": "none",
+    "findings": [],
+    "unconfirmed_mentions": [],
+    "queries_used": [],
+    "raw_snippets_preserved": null
+  },
+  "sources": [
+    {
+      "source": "companies_house",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T14:52:30.245688Z",
+      "from_cache": true,
+      "latency_ms": 2
+    },
+    {
+      "source": "news",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:39:33.819892Z",
+      "from_cache": false,
+      "latency_ms": 4210
+    },
+    {
+      "source": "opensanctions",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:39:29.826798Z",
+      "from_cache": false,
+      "latency_ms": 213
+    }
+  ],
+  "risk_tier": "high",
+  "risk_points": 0,
+  "risk_breakdown": [
+    {
+      "signal": "dissolved",
+      "points": 0,
+      "evidence": "dissolved"
+    }
+  ],
+  "blocking_notice": "This company is dissolved — a payment to this entity should not proceed.",
+  "completeness_score": 0.333,
+  "narrative": "TUNIC LTD currently sits in the high risk tier. The primary reason for this assessment is that official records show the company has been dissolved. A dissolved status means the business has legally ceased operations and is no longer active, which presents significant credit and operational risks for any prospective partners, vendors, or customers.",
+  "model_ids": {
+    "extraction": "gemini-3.5-flash-lite",
+    "synthesis": "gemini-3.5-flash-lite"
+  },
+  "prompt_versions": {
+    "extraction": "extraction_v1",
+    "synthesis": "synthesis_v1"
+  }
+}

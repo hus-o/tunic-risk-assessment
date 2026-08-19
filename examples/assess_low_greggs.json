@@ -1,0 +1,156 @@
+{
+  "request_id": "22cab912-af6c-4d9e-a64f-3be30434097e",
+  "generated_at": "2026-08-19T22:39:43.146283Z",
+  "input_echo": {
+    "company_name": "Greggs PLC",
+    "registration_number": "00502851",
+    "jurisdiction": "GB"
+  },
+  "name_mismatch_warning": null,
+  "profile": {
+    "company_name": "GREGGS PLC",
+    "registration_number": "00502851",
+    "jurisdiction": "GB",
+    "company_status": "active",
+    "company_type": "plc",
+    "registered_address": "Greggs House, Quorum Business Park, Newcastle Upon Tyne, NE12 8BU",
+    "has_insolvency_history": false,
+    "undeliverable_registered_office_address": false,
+    "registered_office_is_in_dispute": false,
+    "filings": {
+      "incorporation_date": "1951-12-29",
+      "age_months": 908,
+      "accounts_overdue": false,
+      "confirmation_overdue": false,
+      "too_new_to_have_filed": false
+    },
+    "officers": [
+      {
+        "name": "CURRIE, Roisin",
+        "officer_role": "director",
+        "appointed_on": "2022-02-01",
+        "is_corporate": false,
+        "other_appointments": 1,
+        "count_basis": "active"
+      },
+      {
+        "name": "DAVIES, Matthew Samuel",
+        "officer_role": "director",
+        "appointed_on": "2022-08-02",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      },
+      {
+        "name": "HUTTON, Richard John",
+        "officer_role": "director",
+        "appointed_on": "2006-03-13",
+        "is_corporate": false,
+        "other_appointments": 11,
+        "count_basis": "active"
+      },
+      {
+        "name": "MILLS, Nigel Gordon",
+        "officer_role": "director",
+        "appointed_on": "2023-03-07",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      },
+      {
+        "name": "ROGERS, Tamara Jane",
+        "officer_role": "director",
+        "appointed_on": "2024-06-01",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      },
+      {
+        "name": "SINGH, Ikdeep",
+        "officer_role": "director",
+        "appointed_on": "2026-07-01",
+        "is_corporate": false,
+        "other_appointments": 0,
+        "count_basis": "active"
+      },
+      {
+        "name": "SMOTHERS, Richard",
+        "officer_role": "director",
+        "appointed_on": "2026-02-01",
+        "is_corporate": false,
+        "other_appointments": 1,
+        "count_basis": "active"
+      },
+      {
+        "name": "WEEDALL, Lynne Marie",
+        "officer_role": "director",
+        "appointed_on": "2022-05-17",
+        "is_corporate": false,
+        "other_appointments": 2,
+        "count_basis": "active"
+      }
+    ],
+    "officers_truncated": false
+  },
+  "sanctions": {
+    "match_found": false,
+    "threshold": 0.7,
+    "matches": []
+  },
+  "adverse_media": {
+    "coverage": "none",
+    "findings": [],
+    "unconfirmed_mentions": [],
+    "queries_used": [],
+    "raw_snippets_preserved": null
+  },
+  "sources": [
+    {
+      "source": "companies_house",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T14:40:18.673056Z",
+      "from_cache": true,
+      "latency_ms": 4
+    },
+    {
+      "source": "news",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:39:40.990844Z",
+      "from_cache": false,
+      "latency_ms": 5263
+    },
+    {
+      "source": "opensanctions",
+      "status": "succeeded",
+      "reason": null,
+      "detail": null,
+      "fetched_at": "2026-08-19T22:39:35.923288Z",
+      "from_cache": false,
+      "latency_ms": 187
+    }
+  ],
+  "risk_tier": "low",
+  "risk_points": 1,
+  "risk_breakdown": [
+    {
+      "signal": "moderate_director_overlap",
+      "points": 1,
+      "evidence": "director with 11 active appointments elsewhere"
+    }
+  ],
+  "blocking_notice": null,
+  "completeness_score": 0.333,
+  "narrative": "Greggs PLC presents a low overall risk profile, supported by its long operational history since 1951. The company displays a single moderate risk signal regarding director overlap, specifically involving one board member who holds eleven active appointments in other organizations. While this indicates that the individual maintains multiple governance responsibilities across different entities, such external commitments are common for experienced directors and do not present an immediate threat to the operational stability or compliance of Greggs PLC. Consequently, the company remains in a secure risk tier, requiring only standard ongoing monitoring.",
+  "model_ids": {
+    "extraction": "gemini-3.5-flash-lite",
+    "synthesis": "gemini-3.5-flash-lite"
+  },
+  "prompt_versions": {
+    "extraction": "extraction_v1",
+    "synthesis": "synthesis_v1"
+  }
+}

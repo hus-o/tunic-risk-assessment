@@ -1,0 +1,52 @@
+{
+  "resolution": "ambiguous",
+  "candidates": [
+    {
+      "company_name": "EVRAZ PLC",
+      "registration_number": "07784342",
+      "company_status": "active",
+      "registered_address": "Portman House 2 Portman Street, London, United Kingdom, W1H 6DU",
+      "incorporation_date": null
+    },
+    {
+      "company_name": "EVRAZ NORTH AMERICA PLC",
+      "registration_number": "08311287",
+      "company_status": "active",
+      "registered_address": "2 Portman Street, London, England, W1H 6DU",
+      "incorporation_date": null
+    },
+    {
+      "company_name": "EVRAZ SURREY LTD",
+      "registration_number": "15869244",
+      "company_status": "active",
+      "registered_address": "133 Upper Hale Road, Farnham, England, GU9 0JF",
+      "incorporation_date": null
+    },
+    {
+      "company_name": "EVRAZ HOLDINGS UK LIMITED",
+      "registration_number": "15185704",
+      "company_status": "dissolved",
+      "registered_address": "86-90 Paul Street, London, England, EC2A 4NE",
+      "incorporation_date": null
+    },
+    {
+      "company_name": "EVRAZPUMP LP",
+      "registration_number": "SL014472",
+      "company_status": "active",
+      "registered_address": "Centre Office 58a Broughton Street Edinburgh, Scotland, EH1 3SA",
+      "incorporation_date": null
+    },
+    {
+      "company_name": "ESG EVRAZIA LIMITED",
+      "registration_number": "09089544",
+      "company_status": "dissolved",
+      "registered_address": "16 Odeon Court 5 Chicksand Street, London, E1 5LB",
+      "incorporation_date": null
+    }
+  ],
+  "query_echo": {
+    "company_name": "Evraz",
+    "registration_number": null,
+    "jurisdiction": "GB"
+  }
+}

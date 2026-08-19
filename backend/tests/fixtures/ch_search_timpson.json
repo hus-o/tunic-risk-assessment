@@ -1,0 +1,279 @@
+{
+  "items": [
+    {
+      "address": {
+        "address_line_1": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT",
+        "premises": "Timpson House"
+      },
+      "address_snippet": "Timpson House, Claverton Road Wythenshawe, Manchester, M23 9TT",
+      "company_number": "00675216",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "1960-11-16",
+      "description": "00675216 - Incorporated on 16 November 1960",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/00675216"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "Roundthorn Industrial Estate",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT",
+        "premises": "Timpson House Claverton Road",
+        "region": "Lancs"
+      },
+      "address_snippet": "Timpson House Claverton Road, Roundthorn Industrial Estate, Manchester, Lancs, M23 9TT",
+      "company_number": "00323208",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "1937-01-16",
+      "description": "00323208 - Incorporated on 16 January 1937",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/00323208"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "TIMPSON LIMITED \u00b7 TIMPSON SHOE REPAIRS LIMITED \u00b7 TIMPSON SHOES (ENGLAND) LIMITED ",
+      "title": "SANDYMERE LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT",
+        "premises": "Timpson House"
+      },
+      "address_snippet": "Timpson House, Claverton Road Wythenshawe, Manchester, M23 9TT",
+      "company_number": "02339274",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "1989-01-25",
+      "description": "02339274 - Incorporated on 25 January 1989",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/02339274"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "TIMPSON PUBLIC LIMITED COMPANY",
+      "title": "TIMPSON GROUP LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "Ash",
+        "country": "England",
+        "locality": "Canterbury",
+        "postal_code": "CT3 2HU",
+        "premises": "Morella Villa Durlock Road",
+        "region": "Kent"
+      },
+      "address_snippet": "Morella Villa Durlock Road, Ash, Canterbury, Kent, England, CT3 2HU",
+      "company_number": "17117864",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "2026-03-26",
+      "description": "17117864 - Incorporated on 26 March 2026",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/17117864"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON ADVISORY LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "Roundthorn Industrial Estate",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT",
+        "premises": "Timpson House Claverton Road"
+      },
+      "address_snippet": "Timpson House Claverton Road, Roundthorn Industrial Estate, Manchester, M23 9TT",
+      "company_number": "08841681",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "2014-01-13",
+      "description": "08841681 - Incorporated on 13 January 2014",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/08841681"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON ARKHIVE LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "St Mawgan",
+        "country": "England",
+        "locality": "Newquay",
+        "postal_code": "TR8 4AE",
+        "premises": "Penvose Farm",
+        "region": "Cornwall"
+      },
+      "address_snippet": "Penvose Farm, St Mawgan, Newquay, Cornwall, England, TR8 4AE",
+      "company_number": "13453248",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "2021-06-14",
+      "description": "13453248 - Incorporated on 14 June 2021",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/13453248"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON CARPENTRY LTD"
+    },
+    {
+      "address": {
+        "address_line_1": "48 West George Street",
+        "country": "Scotland",
+        "locality": "Glasgow",
+        "postal_code": "G2 1BP",
+        "premises": "Clyde Offices"
+      },
+      "address_snippet": "Clyde Offices, 48 West George Street, Glasgow, Scotland, G2 1BP",
+      "company_number": "SC799196",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "2024-02-15",
+      "description": "SC799196 - Incorporated on 15 February 2024",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/SC799196"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON COMMUNICATIONS LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "Delaunays Road",
+        "country": "England",
+        "locality": "Manchester",
+        "postal_code": "M8 4QS",
+        "premises": "26"
+      },
+      "address_snippet": "26 Delaunays Road, Manchester, England, M8 4QS",
+      "company_number": "14613650",
+      "company_status": "dissolved",
+      "company_type": "ltd",
+      "date_of_cessation": "2026-07-14",
+      "date_of_creation": "2023-01-24",
+      "description": "14613650 - Dissolved on 14 July 2026",
+      "description_identifier": [
+        "dissolved-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/14613650"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON CONSTRUCTION LTD"
+    },
+    {
+      "address": {
+        "address_line_1": "Claverton Road Wythenshawe",
+        "locality": "Manchester",
+        "postal_code": "M23 9TT",
+        "premises": "Timpson House"
+      },
+      "address_snippet": "Timpson House, Claverton Road Wythenshawe, Manchester, M23 9TT",
+      "company_number": "01490436",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "1980-04-14",
+      "description": "01490436 - Incorporated on 14 April 1980",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/01490436"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON DORMANT COMPANY LIMITED"
+    },
+    {
+      "address": {
+        "address_line_1": "Willes Close",
+        "country": "United Kingdom",
+        "locality": "Faringdon",
+        "postal_code": "SN7 7DU",
+        "premises": "2",
+        "region": "Oxfordshire"
+      },
+      "address_snippet": "2 Willes Close, Faringdon, Oxfordshire, United Kingdom, SN7 7DU",
+      "company_number": "13377719",
+      "company_status": "active",
+      "company_type": "ltd",
+      "date_of_creation": "2021-05-05",
+      "description": "13377719 - Incorporated on 5 May 2021",
+      "description_identifier": [
+        "incorporated-on"
+      ],
+      "kind": "searchresults#company",
+      "links": {
+        "self": "/company/13377719"
+      },
+      "matches": {
+        "snippet": []
+      },
+      "snippet": "",
+      "title": "TIMPSON ENGINEERING LTD"
+    }
+  ],
+  "items_per_page": 10,
+  "kind": "search#companies",
+  "page_number": 1,
+  "start_index": 0,
+  "total_results": 75
+}
